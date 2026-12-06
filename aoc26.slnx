@@ -1,2 +1,5 @@
 <Solution>
+  <Folder Name="/luca/">
+    <Project Path="luca/door-1/door-1.csproj" />
+  </Folder>
 </Solution>
